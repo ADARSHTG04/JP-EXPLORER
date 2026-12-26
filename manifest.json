@@ -1,0 +1,25 @@
+{
+  "name": "Japanese Word Explorer",
+  "short_name": "JP Explorer",
+  "description": "Search 7,811 JLPT N5-N1 Japanese words across Hiragana, Katakana, and Kanji with writing practice, audio, and quizzes.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#fafaf9",
+  "theme_color": "#e11d48",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
